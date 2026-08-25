@@ -5,7 +5,6 @@
 **Difficulty:** Easy  
 **Points:** 50  
 **Platform:** CyberTalents  
-**Challenge URL:** [cybertalents.com/challenges/osci/lake](https://cybertalents.com/challenges/osci/lake)  
 **Flag:** `flag{joshua_cripps}`  
 **Writeup by:** zham
 
