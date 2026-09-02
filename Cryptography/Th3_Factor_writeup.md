@@ -1,12 +1,12 @@
 # Th3 Factor — CyberTalents Writeup
 
-**Challenge:** Th3 Factor
-**Category:** Cryptography
-**Difficulty:** Medium
-**Points:** 100
-**Flag:** `flag{H0p3_Y0u_3nj0y3d_y0ur_f4ct0r1z4t10n}`
-**Platform:** CyberTalents
-**Writeup by:** zham
+**Challenge:** Th3 Factor  
+**Category:** Cryptography  
+**Difficulty:** Medium  
+**Points:** 100  
+**Flag:** `flag{H0p3_Y0u_3nj0y3d_y0ur_f4ct0r1z4t10n}`  
+**Platform:** CyberTalents  
+**Writeup by:** zham  
 
 ## Description
 
