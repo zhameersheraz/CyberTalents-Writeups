@@ -1,12 +1,12 @@
 # Up — CyberTalents Writeup
 
-**Challenge:** Up
-**Category:** Cryptography
-**Difficulty:** Easy
-**Points:** 50
-**Flag:** `flag{Y0uG0T_MeHAH4}`
-**Platform:** CyberTalents
-**Writeup by:** zham
+**Challenge:** Up  
+**Category:** Cryptography  
+**Difficulty:** Easy  
+**Points:** 50  
+**Flag:** `flag{Y0uG0T_MeHAH4}`  
+**Platform:** CyberTalents  
+**Writeup by:** zham  
 
 ## Description
 
