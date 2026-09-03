@@ -1,9 +1,9 @@
-# Challenge: G&P List
-**Category:** Digital Forensics
-**Difficulty:** Basic
-**Points:** 25
-**Flag:** 877c1fa0445adaedc5365d9c139c5219
-**Platform:** CyberTalents 2017
+# Challenge: G&P List  
+**Category:** Digital Forensics  
+**Difficulty:** Basic  
+**Points:** 25  
+**Flag:** 877c1fa0445adaedc5365d9c139c5219  
+**Platform:** CyberTalents 2017  
 
 Writeup by: zham
 
