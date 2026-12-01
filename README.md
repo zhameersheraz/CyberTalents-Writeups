@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="docs/logo.png" width="88" alt="CyberTalents">
+</div>
+
 # CyberTalents Write-ups
 
 The CyberTalents training platform. The folders are their own categories, so a write-up sits where the challenge lives on the platform.
@@ -8,7 +12,7 @@ The CyberTalents training platform. The folders are their own categories, so a w
 
 ---
 
-![A solve from this repository](docs/red-stone-admin.png)
+![A solve from this repository](docs/session-shark-in-the-w1res.png)
 
 *A real session from one of the write-ups below.*
 
