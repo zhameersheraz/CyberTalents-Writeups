@@ -56,6 +56,8 @@ Download the file from the CyberTalents S3 link into a working directory:
 
 ![Terminal session showing the solve](assets/GandPList/session.png)
 
+![Terminal session showing the solve](assets/GandPList/session.png)
+
 ```
 ┌──(zham㉿kali)-[~]
 └─$ mkdir -p gp-list && cd gp-list

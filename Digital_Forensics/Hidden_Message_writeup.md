@@ -56,7 +56,7 @@ The flag `b1a1f2855d2428930e0c9c4ce10500d5` is itself an MD5 hash, just like the
 
 Download the file from the CyberTalents S3 link into a working directory:
 
-![Terminal session showing the solve](assets/Hidden_Message/session.png)
+![Terminal session showing the solve](assets/Hidden-Message/session.png)
 
 ```bash
      

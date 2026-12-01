@@ -73,6 +73,8 @@ First, I unzipped the archive and checked what's inside:
 
 ![Terminal session showing the solve](assets/Arithmetic/session.png)
 
+![Terminal session showing the solve](assets/Arithmetic/session.png)
+
 ```
 ┌──(zham㉿kali)-[/media/sf_downloads]
 └─$ unzip -l arithmetic.zip

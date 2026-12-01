@@ -71,7 +71,7 @@ The flag `s-e-c-r-e-t----f-l-a-g-{-D-i-d-Y-o-u-R-e-a-l-l-y-F-i-n-d-M-e-}-` is a 
 
 Set up a working directory and grab the file:
 
-![Terminal session showing the solve](assets/Can_You_Find_Me/session.png)
+![Terminal session showing the solve](assets/Can-You-Find-Me/session.png)
 
 ```bash
      

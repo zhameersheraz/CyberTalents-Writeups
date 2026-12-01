@@ -76,7 +76,7 @@ The flag `Flag(You_Get_It_2)` is a wordplay on the challenge: the author wants y
 
 Download the file from the CyberTalents S3 link into a working directory:
 
-![Terminal session showing the solve](assets/Lost_Files/session.png)
+![Terminal session showing the solve](assets/Lost-Files/session.png)
 
 ```bash
      

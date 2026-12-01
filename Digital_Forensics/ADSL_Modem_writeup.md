@@ -57,7 +57,7 @@ The flag `Flag{reversing_FW_is_interesting_but_this_is_for_fun``}` is a wordplay
 
 Download the file from the CyberTalents S3 link into a working directory:
 
-![Terminal session showing the solve](assets/ADSL_Modem/session.png)
+![Terminal session showing the solve](assets/ADSL-Modem/session.png)
 
 ```bash
      
