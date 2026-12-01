@@ -7,15 +7,13 @@
 **Solves:** 5106  
 **Platform:** CyberTalents  
 **Writeup by:** zham  
-**Flag:** `fuzzing`
+**Flag:** fuzzing  
 
 ---
 
-## Challenge Description
+## Description
 
-> *"enter a lot of random trash till the application crash"*
-
----
+*"enter a lot of random trash till the application crash"*
 
 ## Solution
 
@@ -25,8 +23,8 @@ The challenge gives us two key hints:
 
 | Clue | Detail |
 |---|---|
-| **Challenge name** | Crash — the application **crashes** |
-| **Description** | Entering a lot of **random trash** until the application crashes |
+| Challenge name | Crash — the application crashes |
+| Description | Entering a lot of random trash until the application crashes |
 
 ### Step 2: OSINT / General Knowledge
 
@@ -40,25 +38,24 @@ The description is the textbook definition of one of the most important vulnerab
 - 🛠️ Popular fuzzing tools include **AFL (American Fuzzy Lop)**, **Boofuzz**, **Peach Fuzzer**, and **libFuzzer**
 - 🔍 Fuzzing is widely used to find vulnerabilities in browsers, operating systems, network protocols, and file parsers
 - 🏆 Many critical real-world vulnerabilities have been discovered through fuzzing
-
 ### Step 3: Format the Answer
 
 The flag is the name of this technique:
 
-```
-fuzzing
+```bash
+     
+fuzzing    
+     
 ```
 
----
+## Key Takeaways
+
+This is a **General Knowledge** challenge. Fuzzing is one of the most powerful and widely used techniques in vulnerability research and security testing. The challenge name **"Crash"** and the description **"random trash till the application crash"** together perfectly describe what fuzzing does — bombard an application with unexpected input until something breaks, exposing a potential security flaw.
 
 ## Flag
 
+```bash
+     
+fuzzing    
+     
 ```
-fuzzing
-```
-
----
-
-## Key Takeaway
-
-This is a **General Knowledge** challenge. Fuzzing is one of the most powerful and widely used techniques in vulnerability research and security testing. The challenge name **"Crash"** and the description **"random trash till the application crash"** together perfectly describe what fuzzing does — bombard an application with unexpected input until something breaks, exposing a potential security flaw.

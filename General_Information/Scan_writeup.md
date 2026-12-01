@@ -7,15 +7,13 @@
 **Solves:** 6301  
 **Platform:** CyberTalents  
 **Writeup by:** zham  
-**Flag:** `nmap`
+**Flag:** nmap  
 
 ---
 
-## Challenge Description
+## Description
 
-> *"One of the famous, free port scanner. Who am i?"*
-
----
+*"One of the famous, free port scanner. Who am i?"*
 
 ## Solution
 
@@ -25,8 +23,8 @@ The challenge gives us two key hints:
 
 | Clue | Detail |
 |---|---|
-| **Challenge name** | Scan — referring to **port scanning** |
-| **Description** | One of the most **famous** and **free** port scanners |
+| Challenge name | Scan — referring to port scanning |
+| Description | One of the most famous and free port scanners |
 
 ### Step 2: OSINT / General Knowledge
 
@@ -42,30 +40,33 @@ A quick search for *"famous free port scanner"* points directly to one tool:
 - 🎬 So famous it has been featured in movies like **The Matrix Reloaded** and **Die Hard 4**
 - 🖥️ Available on **Linux, Windows, and macOS**
 - 🔧 Basic usage in Kali:
+![Terminal session showing the solve](assets/Scan/session.png)
 
-```
-┌──(zham㉿kali)-[~]
-└─$ nmap <target>
+```bash
+     
+┌──(zham㉿kali)-[~]    
+└─$ nmap <target>    
+     
 ```
 
 ### Step 3: Format the Answer
 
 The flag is the name of this tool:
 
-```
-nmap
+```bash
+     
+nmap    
+     
 ```
 
----
+## Key Takeaways
+
+This is a **General Knowledge** challenge. Nmap is one of the most essential tools in cybersecurity and penetration testing — it is almost always the **first step** in any reconnaissance phase. Knowing Nmap and its capabilities is fundamental knowledge for anyone pursuing cybersecurity or CTF competitions.
 
 ## Flag
 
+```bash
+     
+nmap    
+     
 ```
-nmap
-```
-
----
-
-## Key Takeaway
-
-This is a **General Knowledge** challenge. Nmap is one of the most essential tools in cybersecurity and penetration testing — it is almost always the **first step** in any reconnaissance phase. Knowing Nmap and its capabilities is fundamental knowledge for anyone pursuing cybersecurity or CTF competitions.

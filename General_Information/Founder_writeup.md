@@ -7,15 +7,13 @@
 **Solves:** 10613  
 **Platform:** CyberTalents  
 **Writeup by:** zham  
-**Flag:** `Tangent`
+**Flag:** Tangent  
 
 ---
 
-## Challenge Description
+## Description
 
-> *"I have founded two of the most famous Cyber Security conferences across the globe in Las Vegas, USA. I am not The Dark Knight. I am The DarK---------?"*
-
----
+*"I have founded two of the most famous Cyber Security conferences across the globe in Las Vegas, USA. I am not The Dark Knight. I am The DarK---------?"*
 
 ## Solution
 
@@ -25,10 +23,10 @@ The challenge gives us four key hints:
 
 | Clue | Detail |
 |---|---|
-| **Action** | Founded TWO famous cybersecurity conferences |
-| **Location** | Las Vegas, USA |
-| **Not** | The Dark Knight (not Batman) |
-| **Nickname** | Starts with "The DarK..." |
+| Action | Founded TWO famous cybersecurity conferences |
+| Location | Las Vegas, USA |
+| Not | The Dark Knight (not Batman) |
+| Nickname | Starts with "The DarK..." |
 
 ### Step 2: OSINT / General Knowledge
 
@@ -38,27 +36,26 @@ A quick search for *"founder of two cybersecurity conferences Las Vegas"* points
 
 - 🎩 **DEF CON** (founded 1993) — the world's largest hacker conference, held every August in Las Vegas
 - 🎩 **Black Hat** (founded 1997) — one of the most prestigious cybersecurity conferences in the world, also held in Las Vegas
-
 The clue *"I am not The Dark Knight"* is a playful misdirection pointing away from Batman, leading us straight to his real nickname — **The Dark Tangent**.
 
 ### Step 3: Format the Answer
 
 The challenge description ends with "I am The DarK---------?" — the dashes represent the missing letters. The full nickname is **The Dark Tangent**, so the answer is just the last word:
 
-```
-Tangent
+```bash
+     
+Tangent    
+     
 ```
 
----
+## Key Takeaways
+
+This is an **OSINT / General Knowledge** challenge. The key insight is connecting two famous Las Vegas cybersecurity conferences to a single founder. DEF CON and Black Hat are both created by Jeff Moss — known in the hacker community as **The Dark Tangent**. The "Dark Knight" misdirection in the description is a hint pointing you away from Batman and toward his real alias.
 
 ## Flag
 
+```bash
+     
+Tangent    
+     
 ```
-Tangent
-```
-
----
-
-## Key Takeaway
-
-This is an **OSINT / General Knowledge** challenge. The key insight is connecting two famous Las Vegas cybersecurity conferences to a single founder. DEF CON and Black Hat are both created by Jeff Moss — known in the hacker community as **The Dark Tangent**. The "Dark Knight" misdirection in the description is a hint pointing you away from Batman and toward his real alias.

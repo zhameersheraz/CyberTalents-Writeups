@@ -7,15 +7,13 @@
 **Solves:** 10811  
 **Platform:** CyberTalents  
 **Writeup by:** zham  
-**Flag:** `Creeper`
+**Flag:** Creeper  
 
 ---
 
-## Challenge Description
+## Description
 
-> *"I am the First Computer Virus ever known. My name is ........?"*
-
----
+*"I am the First Computer Virus ever known. My name is ........?"*
 
 ## Solution
 
@@ -25,7 +23,7 @@ The challenge gives us one clear hint:
 
 | Clue | Detail |
 |---|---|
-| **Identity** | The first computer virus ever known |
+| Identity | The first computer virus ever known |
 
 ### Step 2: OSINT / General Knowledge
 
@@ -38,25 +36,24 @@ A quick search for *"first computer virus ever known"* points directly to one na
 - 💬 Displayed the message: *"I'm the creeper, catch me if you can!"*
 - 🔁 It was **self-replicating** — it would copy itself from machine to machine across the network
 - 🧹 It was later chased by another program called **Reaper**, which was created specifically to delete Creeper — making Reaper the first known antivirus program
-
 ### Step 3: Format the Answer
 
 The flag is the name of the first computer virus:
 
-```
-Creeper
+```bash
+     
+Creeper    
+     
 ```
 
----
+## Key Takeaways
+
+This is a **General Knowledge / History** challenge. Knowing that Creeper (1971) is the first computer virus is a fundamental piece of cybersecurity history. It is also notable because it inspired the creation of Reaper — the first ever antivirus program — making this one of the most historically significant moments in the entire history of computing.
 
 ## Flag
 
+```bash
+     
+Creeper    
+     
 ```
-Creeper
-```
-
----
-
-## Key Takeaway
-
-This is a **General Knowledge / History** challenge. Knowing that Creeper (1971) is the first computer virus is a fundamental piece of cybersecurity history. It is also notable because it inspired the creation of Reaper — the first ever antivirus program — making this one of the most historically significant moments in the entire history of computing.

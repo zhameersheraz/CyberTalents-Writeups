@@ -7,19 +7,19 @@
 **Solves:** 11281  
 **Platform:** CyberTalents  
 **Writeup by:** zham  
-**Flag:** `Iamtheflag`
+**Flag:** Iamtheflag  
 
 ---
 
-## Challenge Description
+## Description
 
-> *"A hacker leaked the below hash online. Can you crack it to know the password of the CEO?"*
+*"A hacker leaked the below hash online. Can you crack it to know the password of the CEO?"*
 
+```bash
+     
+1ab566b9fa5c0297295743e7c2a6ec27    
+     
 ```
-1ab566b9fa5c0297295743e7c2a6ec27
-```
-
----
 
 ## Solution
 
@@ -31,48 +31,56 @@ The hash is 32 characters long — this is the standard length for an **MD5** ha
 
 **Method 1: hashes.com (Online Lookup)**
 
-1. Go to [https://hashes.com/en/decrypt/hash](https://hashes.com/en/decrypt/hash)
+1. Go to https://hashes.com/en/decrypt/hash
+
 2. Paste the hash and submit
+
 3. Result returned instantly:
 
-```
-1ab566b9fa5c0297295743e7c2a6ec27 : Iamtheflag
+```bash
+     
+1ab566b9fa5c0297295743e7c2a6ec27 : Iamtheflag    
+     
 ```
 
-**Method 2: Hashcat (Kali)**
+**Method 2:****Hashcat****(Kali)**
 
 Save the hash to a file and run hashcat against rockyou wordlist:
 
-```
-┌──(zham㉿kali)-[~]
-└─$ echo "1ab566b9fa5c0297295743e7c2a6ec27" > hash.txt
+![Terminal session showing the solve](assets/Crack-the-Hash/session.png)
 
-┌──(zham㉿kali)-[~]
-└─$ hashcat -m 0 -O hash.txt /usr/share/wordlists/rockyou.txt
+```bash
+     
+┌──(zham㉿kali)-[~]    
+└─$ echo "1ab566b9fa5c0297295743e7c2a6ec27" > hash.txt    
+     
+┌──(zham㉿kali)-[~]    
+└─$ hashcat -m 0 -O hash.txt /usr/share/wordlists/rockyou.txt    
+     
 ```
 
 `-m 0` specifies MD5 mode. `-O` enables optimized kernels for better performance.
 
 **Method 3: John the Ripper (Kali)**
 
+```bash
+     
+┌──(zham㉿kali)-[~]    
+└─$ echo "1ab566b9fa5c0297295743e7c2a6ec27" > hash.txt    
+     
+┌──(zham㉿kali)-[~]    
+└─$ john --format=raw-md5 --wordlist=/usr/share/wordlists/rockyou.txt hash.txt    
+     
 ```
-┌──(zham㉿kali)-[~]
-└─$ echo "1ab566b9fa5c0297295743e7c2a6ec27" > hash.txt
 
-┌──(zham㉿kali)-[~]
-└─$ john --format=raw-md5 --wordlist=/usr/share/wordlists/rockyou.txt hash.txt
-```
+## Key Takeaways
 
----
+MD5 is a broken hashing algorithm and should never be used to store passwords. Because MD5 hashes are precomputed and stored in massive rainbow tables, any common password hashed with MD5 can be reversed instantly using online tools like hashes.com or CrackStation.
 
 ## Flag
 
+```bash
+     
+Iamtheflag    
+     
 ```
-Iamtheflag
-```
-
----
-
-## Key Takeaway
-
-MD5 is a broken hashing algorithm and should never be used to store passwords. Because MD5 hashes are precomputed and stored in massive rainbow tables, any common password hashed with MD5 can be reversed instantly using online tools like hashes.com or CrackStation.

@@ -7,15 +7,13 @@
 **Solves:** 10093  
 **Platform:** CyberTalents  
 **Writeup by:** zham  
-**Flag:** `OWASP`
+**Flag:** OWASP  
 
 ---
 
-## Challenge Description
+## Description
 
-> *"I am an Organization that releases the Top 10 Vulnerabilities in Application Security. I am ......?"*
-
----
+*"I am an Organization that releases the Top 10 Vulnerabilities in Application Security. I am ......?"*
 
 ## Solution
 
@@ -25,8 +23,8 @@ The challenge gives us two clear hints:
 
 | Clue | Detail |
 |---|---|
-| **Type** | An organization |
-| **Known for** | Releasing the Top 10 Vulnerabilities in Application Security |
+| Type | An organization |
+| Known for | Releasing the Top 10 Vulnerabilities in Application Security |
 
 ### Step 2: OSINT / General Knowledge
 
@@ -39,25 +37,24 @@ A quick search for *"organization top 10 vulnerabilities application security"* 
 - 🔓 All resources are **free and open** to the public
 - 🏆 The OWASP Top 10 is used worldwide by developers, security teams, and organizations as the baseline for securing web applications
 - 📌 Current top entries include vulnerabilities like **Injection, Broken Access Control, Cryptographic Failures**, and more
-
 ### Step 3: Format the Answer
 
 The flag is the organization's abbreviation:
 
-```
-OWASP
+```bash
+     
+OWASP    
+     
 ```
 
----
+## Key Takeaways
+
+This is a **General Knowledge** challenge. OWASP and its Top 10 list are fundamental knowledge for anyone in cybersecurity — especially in web application security. If you are doing CTFs or working in security, the OWASP Top 10 is essential reading: https://owasp.org/www-project-top-ten/
 
 ## Flag
 
+```bash
+     
+OWASP    
+     
 ```
-OWASP
-```
-
----
-
-## Key Takeaway
-
-This is a **General Knowledge** challenge. OWASP and its Top 10 list are fundamental knowledge for anyone in cybersecurity — especially in web application security. If you are doing CTFs or working in security, the OWASP Top 10 is essential reading: [https://owasp.org/www-project-top-ten/](https://owasp.org/www-project-top-ten/)

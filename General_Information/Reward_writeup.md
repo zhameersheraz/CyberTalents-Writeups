@@ -7,15 +7,13 @@
 **Solves:** 3254  
 **Platform:** CyberTalents  
 **Writeup by:** zham  
-**Flag:** `BugBounty`
+**Flag:** BugBounty  
 
 ---
 
-## Challenge Description
+## Description
 
-> *"I receive a reward or mentioned on a wall of fame when i found vulnerability. I am participating in ..... program? Format of Flag (Do not use spaces)"*
-
----
+*"I receive a reward or mentioned on a wall of fame when i found vulnerability. I am participating in ..... program? Format of Flag (Do not use spaces)"*
 
 ## Solution
 
@@ -25,9 +23,9 @@ The challenge gives us three key hints:
 
 | Clue | Detail |
 |---|---|
-| **Challenge name** | Reward — receiving something for finding a vulnerability |
-| **Description** | Get a **reward or wall of fame mention** for finding vulnerabilities |
-| **Format** | No spaces in the answer |
+| Challenge name | Reward — receiving something for finding a vulnerability |
+| Description | Get a reward or wall of fame mention for finding vulnerabilities |
+| Format | No spaces in the answer |
 
 ### Step 2: OSINT / General Knowledge
 
@@ -41,25 +39,24 @@ The description perfectly describes one of the most well-known programs in cyber
 - 🌐 Popular bug bounty platforms include **HackerOne**, **Bugcrowd**, and **Intigriti**
 - 🏆 Payouts can range from a few hundred dollars to **millions** for critical vulnerabilities
 - ✅ It is a legal and ethical way to practice hacking and get paid for it
-
 ### Step 3: Format the Answer
 
 The challenge says **"Do not use spaces"** — so the two words are written together:
 
-```
-BugBounty
+```bash
+     
+BugBounty    
+     
 ```
 
----
+## Key Takeaways
+
+This is a **General Knowledge** challenge. Bug Bounty programs are one of the most important developments in modern cybersecurity — they create a legal pathway for ethical hackers to report vulnerabilities and get rewarded instead of exploiting them. If you are interested in ethical hacking, bug bounty hunting is a great way to practice real-world skills and earn money at the same time.
 
 ## Flag
 
+```bash
+     
+BugBounty    
+     
 ```
-BugBounty
-```
-
----
-
-## Key Takeaway
-
-This is a **General Knowledge** challenge. Bug Bounty programs are one of the most important developments in modern cybersecurity — they create a legal pathway for ethical hackers to report vulnerabilities and get rewarded instead of exploiting them. If you are interested in ethical hacking, bug bounty hunting is a great way to practice real-world skills and earn money at the same time.

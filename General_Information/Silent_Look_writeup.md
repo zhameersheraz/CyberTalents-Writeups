@@ -7,17 +7,15 @@
 **Solves:** 3138  
 **Platform:** CyberTalents  
 **Writeup by:** zham  
-**Flag:** `passive information gathering`
+**Flag:** passive information gathering  
 
 ---
 
-## Challenge Description
+## Description
 
-> *"Gathering as much information as possible without establishing contact between the pen tester and the target which you are collecting information."*
+*"Gathering as much information as possible without establishing contact between the pen tester and the target which you are collecting information."*
 
 **Flag Format:** XXXXXXX XXXXXXXXXX XXXXXXXX
-
----
 
 ## Solution
 
@@ -27,9 +25,9 @@ The challenge gives us three key hints:
 
 | Clue | Detail |
 |---|---|
-| **Challenge name** | Silent Look — gathering info **silently**, without being detected |
-| **Description** | Gathering information **without establishing contact** with the target |
-| **Flag format** | Three words — XXXXXXX XXXXXXXXXX XXXXXXXX |
+| Challenge name | Silent Look — gathering info silently, without being detected |
+| Description | Gathering information without establishing contact with the target |
+| Flag format | Three words — XXXXXXX XXXXXXXXXX XXXXXXXX |
 
 ### Step 2: OSINT / General Knowledge
 
@@ -43,25 +41,24 @@ The description perfectly defines one phase of penetration testing:
 - 🆚 Opposite of **Active Information Gathering** — which involves direct interaction like port scanning, which can be detected
 - 📋 This is the **first phase** of any penetration test or ethical hacking engagement
 - 🛠️ Common tools: **Maltego, theHarvester, Recon-ng, WHOIS, Shodan**
-
 ### Step 3: Format the Answer
 
 The flag format is three words matching XXXXXXX XXXXXXXXXX XXXXXXXX:
 
-```
-passive information gathering
+```bash
+     
+passive information gathering    
+     
 ```
 
----
+## Key Takeaways
+
+This is a **General Knowledge / Penetration Testing** challenge. Passive information gathering is the safest and stealthiest phase of a penetration test — it leaves no trace on the target's systems since there is no direct interaction. The challenge name **"Silent Look"** perfectly captures this — you are watching from a distance without ever making contact. Understanding the difference between passive and active reconnaissance is fundamental to ethical hacking methodology.
 
 ## Flag
 
+```bash
+     
+passive information gathering    
+     
 ```
-passive information gathering
-```
-
----
-
-## Key Takeaway
-
-This is a **General Knowledge / Penetration Testing** challenge. Passive information gathering is the safest and stealthiest phase of a penetration test — it leaves no trace on the target's systems since there is no direct interaction. The challenge name **"Silent Look"** perfectly captures this — you are watching from a distance without ever making contact. Understanding the difference between passive and active reconnaissance is fundamental to ethical hacking methodology.

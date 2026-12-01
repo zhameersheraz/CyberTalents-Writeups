@@ -7,15 +7,13 @@
 **Solves:** 3092  
 **Platform:** CyberTalents  
 **Writeup by:** zham  
-**Flag:** `CSRF`
+**Flag:** CSRF  
 
 ---
 
-## Challenge Description
+## Description
 
-> *"Type of malicious exploit of a website where unauthorized commands are submitted from a user that the web application trusts."*
-
----
+*"Type of malicious exploit of a website where unauthorized commands are submitted from a user that the web application trusts."*
 
 ## Solution
 
@@ -25,8 +23,8 @@ The challenge gives us two key hints:
 
 | Clue | Detail |
 |---|---|
-| **Challenge name** | one click — CSRF is also known as a **one-click attack** |
-| **Description** | Unauthorized commands submitted from a **trusted user** of the web application |
+| Challenge name | one click — CSRF is also known as a one-click attack |
+| Description | Unauthorized commands submitted from a trusted user of the web application |
 
 ### Step 2: OSINT / General Knowledge
 
@@ -40,25 +38,24 @@ The description is the textbook definition of one of the OWASP Top 10 vulnerabil
 - 🔐 Example: A victim is logged into their bank. They visit a malicious site that silently sends a request to transfer money — the bank trusts the request because the victim is authenticated
 - 🛡️ Defenses include **CSRF tokens**, **SameSite cookies**, and **checking the Referer header**
 - 📋 CSRF is listed in the **OWASP Top 10** as one of the most critical web application security risks
-
 ### Step 3: Format the Answer
 
 The flag is the abbreviation of this attack type:
 
-```
-CSRF
+```bash
+     
+CSRF    
+     
 ```
 
----
+## Key Takeaways
+
+This is a **General Knowledge / Web Security** challenge. CSRF is one of the most important web vulnerabilities to understand — it exploits the **trust** a web application has in an authenticated user's browser. The challenge name **"one click"** is a direct reference to CSRF's nickname as a one-click attack. Understanding CSRF and how to defend against it (CSRF tokens, SameSite cookies) is essential knowledge for any web security professional.
 
 ## Flag
 
+```bash
+     
+CSRF    
+     
 ```
-CSRF
-```
-
----
-
-## Key Takeaway
-
-This is a **General Knowledge / Web Security** challenge. CSRF is one of the most important web vulnerabilities to understand — it exploits the **trust** a web application has in an authenticated user's browser. The challenge name **"one click"** is a direct reference to CSRF's nickname as a one-click attack. Understanding CSRF and how to defend against it (CSRF tokens, SameSite cookies) is essential knowledge for any web security professional.

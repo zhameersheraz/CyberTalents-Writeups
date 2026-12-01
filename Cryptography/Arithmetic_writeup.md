@@ -4,14 +4,14 @@
 **Category:** Cryptography  
 **Difficulty:** Easy  
 **Points:** 100  
-**Solves:** 375
-**Platform:** CyberTalents    
-**Writeup by:** zham
-**Flag:** `FLAG{SM4LL_57473_HAHA}` 
+**Solves:** 375  
+**Platform:** CyberTalents  
+**Writeup by:** zham  
+**Flag:** `FLAG{SM4LL_57473_HAHA}`  
 
 ---
 
-## Challenge Description
+## Description
 
 I was given two files:
 
@@ -70,6 +70,8 @@ But looks can be deceiving.
 ### Step 1: Examine the Files
 
 First, I unzipped the archive and checked what's inside:
+
+![Terminal session showing the solve](assets/Arithmetic/session.png)
 
 ```
 ┌──(zham㉿kali)-[/media/sf_downloads]
@@ -278,7 +280,7 @@ The flag decrypts to: **"Small state haha"** — a playful nod to the tiny effec
 
 ---
 
-## Key Takeaway
+## Key Takeaways
 
 This challenge is a perfect reminder that **modular reduction in polynomials is not a one-way street**. A 256-bit state doesn't guarantee 256 bits of security if the algorithm only uses a few bits at a time.
 

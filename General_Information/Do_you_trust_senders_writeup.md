@@ -7,15 +7,13 @@
 **Solves:** 3483  
 **Platform:** CyberTalents  
 **Writeup by:** zham  
-**Flag:** `spoofing`
+**Flag:** spoofing  
 
 ---
 
-## Challenge Description
+## Description
 
-> *"Receive malware from a known person. What is the attack type?"*
-
----
+*"Receive malware from a known person. What is the attack type?"*
 
 ## Solution
 
@@ -25,8 +23,8 @@ The challenge gives us two key hints:
 
 | Clue | Detail |
 |---|---|
-| **Challenge name** | Do you trust senders — questioning trust in who sent the message |
-| **Description** | Receiving malware from someone who appears to be a **known person** |
+| Challenge name | Do you trust senders — questioning trust in who sent the message |
+| Description | Receiving malware from someone who appears to be a known person |
 
 ### Step 2: OSINT / General Knowledge
 
@@ -39,25 +37,24 @@ The key word in the description is **"known person"** — the sender appears to 
 - 🦠 In this challenge, the spoofed sender delivers **malware** to the victim who trusts the source
 - 🌐 Other types of spoofing include **IP spoofing**, **DNS spoofing**, **ARP spoofing**, and **caller ID spoofing**
 - 🔍 The challenge name **"Do you trust senders"** directly asks whether you blindly trust who an email or message appears to be from
-
 ### Step 3: Format the Answer
 
 The flag is the name of this attack type:
 
-```
-spoofing
+```bash
+     
+spoofing    
+     
 ```
 
----
+## Key Takeaways
+
+This is a **General Knowledge** challenge. The critical insight is the phrase **"known person"** — the victim receives malware from someone they think they know, meaning the attacker has faked that person's identity. This is **spoofing**. Always verify the actual sender address and never blindly trust who a message claims to be from — the display name and the real sender address can be completely different.
 
 ## Flag
 
+```bash
+     
+spoofing    
+     
 ```
-spoofing
-```
-
----
-
-## Key Takeaway
-
-This is a **General Knowledge** challenge. The critical insight is the phrase **"known person"** — the victim receives malware from someone they think they know, meaning the attacker has faked that person's identity. This is **spoofing**. Always verify the actual sender address and never blindly trust who a message claims to be from — the display name and the real sender address can be completely different.

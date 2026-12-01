@@ -7,15 +7,13 @@
 **Solves:** 4466  
 **Platform:** CyberTalents  
 **Writeup by:** zham  
-**Flag:** `poisoning`
+**Flag:** poisoning  
 
 ---
 
-## Challenge Description
+## Description
 
-> *"I am a type of attacks that used to spread malware. I push data in the cache records of your DNS. I am cache .......?"*
-
----
+*"I am a type of attacks that used to spread malware. I push data in the cache records of your DNS. I am cache .......?"*
 
 ## Solution
 
@@ -25,9 +23,9 @@ The challenge gives us three key hints:
 
 | Clue | Detail |
 |---|---|
-| **Challenge name** | Cash — sounds like **Cache** (DNS cache) |
-| **Description** | Pushes malicious data into **DNS cache records** |
-| **Fill in the blank** | "I am cache ......?" |
+| Challenge name | Cash — sounds like Cache (DNS cache) |
+| Description | Pushes malicious data into DNS cache records |
+| Fill in the blank | "I am cache ......?" |
 
 ### Step 2: OSINT / General Knowledge
 
@@ -41,25 +39,24 @@ The description fills in directly to one well-known attack type:
 - 🦠 Used to **spread malware**, steal credentials, and perform **man-in-the-middle attacks**
 - 🔍 The challenge name **"Cash"** is a play on **"Cache"** — where the poisoned data is stored
 - 🛡️ Defenses include **DNSSEC** (DNS Security Extensions), which digitally signs DNS records to prevent tampering
-
 ### Step 3: Format the Answer
 
 The description says "I am cache ......?" — the missing word is:
 
-```
-poisoning
+```bash
+     
+poisoning    
+     
 ```
 
----
+## Key Takeaways
+
+This is a **General Knowledge** challenge. DNS Cache Poisoning is one of the most dangerous network attacks because it silently redirects users without any visible warning. The challenge name **"Cash"** is a clever wordplay on **"Cache"** — pointing directly to where the attack takes place. Understanding DNS and how it can be manipulated is essential knowledge in cybersecurity.
 
 ## Flag
 
+```bash
+     
+poisoning    
+     
 ```
-poisoning
-```
-
----
-
-## Key Takeaway
-
-This is a **General Knowledge** challenge. DNS Cache Poisoning is one of the most dangerous network attacks because it silently redirects users without any visible warning. The challenge name **"Cash"** is a clever wordplay on **"Cache"** — pointing directly to where the attack takes place. Understanding DNS and how it can be manipulated is essential knowledge in cybersecurity.

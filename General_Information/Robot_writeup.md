@@ -7,15 +7,13 @@
 **Solves:** 8534  
 **Platform:** CyberTalents  
 **Writeup by:** zham  
-**Flag:** `bot`
+**Flag:** bot  
 
 ---
 
-## Challenge Description
+## Description
 
-> *"A group or network of machines that are controlled by an attacker to do a certain task"*
-
----
+*"A group or network of machines that are controlled by an attacker to do a certain task"*
 
 ## Solution
 
@@ -25,8 +23,8 @@ The challenge gives us two key hints:
 
 | Clue | Detail |
 |---|---|
-| **Challenge name** | Robot — shortened to **bot** |
-| **Description** | A group or network of machines controlled by an attacker to do a certain task |
+| Challenge name | Robot — shortened to bot |
+| Description | A group or network of machines controlled by an attacker to do a certain task |
 
 ### Step 2: OSINT / General Knowledge
 
@@ -39,27 +37,26 @@ The description is defining a **botnet** — a network of compromised machines. 
 - 👾 Each infected machine is called a **bot** (also sometimes called a **zombie**)
 - ⚡ Bots are used by attackers to carry out tasks such as DDoS attacks, sending spam, stealing credentials, or mining cryptocurrency
 - 🎮 The attacker controlling the bots is called a **botmaster** or **bot herder**, and they communicate through a **C&C (Command and Control)** server
-
 The challenge name **"Robot"** is a direct hint — strip it down and you get **bot**.
 
 ### Step 3: Format the Answer
 
 The flag is what each individual controlled machine is called:
 
-```
-bot
+```bash
+     
+bot    
+     
 ```
 
----
+## Key Takeaways
+
+This is a **General Knowledge** challenge testing cybersecurity terminology. The key distinction here is that the description defines a **botnet** (the whole network), but the answer is **bot** — the individual compromised machine. The challenge name "Robot" is the giveaway, pointing directly to the shortened form **bot**.
 
 ## Flag
 
+```bash
+     
+bot    
+     
 ```
-bot
-```
-
----
-
-## Key Takeaway
-
-This is a **General Knowledge** challenge testing cybersecurity terminology. The key distinction here is that the description defines a **botnet** (the whole network), but the answer is **bot** — the individual compromised machine. The challenge name "Robot" is the giveaway, pointing directly to the shortened form **bot**.
